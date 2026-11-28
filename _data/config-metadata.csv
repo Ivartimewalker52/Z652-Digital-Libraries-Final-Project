@@ -1,0 +1,16 @@
+field,display_name,browse_link
+title,Title,
+creator,Creator,true
+date,Date,true
+description,Description,
+subject,Subjects,true
+source,Source,
+rank,Rank,true
+type,Type,
+format,Format,
+measurements,Measurements,
+shape,Shape,true
+language,Language,true
+rights,Rights,
+rightsstatement,Rights Statement,
+image_description,Image Description,
