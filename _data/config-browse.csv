@@ -1,0 +1,9 @@
+field,display_name,btn,hidden,sort_name
+title,,,true,Title
+date,Date,,,Date
+creator,Creator,,,Creator
+subject,,true,,Subjects
+location,,true,,
+rank,Rank,,true,Rank
+shape,Shape,,true,Shape
+language,Language,,true,Language
