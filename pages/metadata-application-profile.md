@@ -11,8 +11,8 @@ This application profile describes the fields and entry rules used for the milit
 <thead>
 <tr>
 <th scope="col">Element</th>
-<th scope="col">Dublin Core mapping</th>
-<th scope="col">Value scheme</th>
+<th scope="col">Dublin Core Mapping</th>
+<th scope="col">Value Scheme</th>
 <th scope="col">Obligation</th>
 <th scope="col">Cardinality</th>
 <th scope="col">Input guidelines</th>
