@@ -38,4 +38,4 @@ If you're interested in learning more about challenge coins, please consult this
 
 *The Department of War [nor a respective Military Service or any other DOW Component] does not approve, endorse, or authorize this site.*
 
-It's my understanding that as works by the Federal Government employees in their official capacity cannot copyrighted, Fair Use Permission applies to the challenge coins featured in this collection. That being stated, if you have questions or concerns, reach out to my email at [llbabcoc@iu.edu](mailto:llbabcoc@iu.edu).
+It's my understanding that as works by Federal Government employees in their official capacity cannot copyrighted, Fair Use Permission applies to the challenge coins featured in this collection. That being stated, if you have questions or concerns, reach out to my email at [llbabcoc@iu.edu](mailto:llbabcoc@iu.edu).
