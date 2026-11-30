@@ -34,5 +34,3 @@ Metadata fields for this project's digital objects can be found on the [Metadata
 If you're interested in learning more about challenge coins, please consult this report from the Congressional Research Service.
 
 <iframe src="{{ '/assets/assets/docs/crs-2004-inr-0102_from_1_to_2.pdf' | relative_url }}" title="Congressional Research Service report on challenge coins" width="100%" height="800" style="border: 1px solid #ccc;" loading="lazy"></iframe>
-
-[Open the Congressional Research Service report in a new tab]({{ '/assets/docs/crs-2004-inr-0102_from_1_to_2.pdf' | relative_url }}).
