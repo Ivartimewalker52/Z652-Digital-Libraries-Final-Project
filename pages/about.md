@@ -36,6 +36,6 @@ If you're interested in learning more about challenge coins, please consult this
 
 *The appearance of U.S. Department of War visual information does not imply or constitute DOW endorsement.*
 
-*The Department of War [nor a respective Military Service or any other DOW Component] does not approve, endorse, or authorize this digital collection.*
+*The Department of War [nor a respective Military Service or any other DOW Component] does not approve, endorse, or authorize this site.*
 
-It's my understanding that Fair Use Permission applies to the challenge coins featured in this collection. That being stated, if you have questions or concerns, reach out to my email at [llbabcoc@iu.edu](mailto:llbabcoc@iu.edu).
+It's my understanding that as works by the Federal Government employees in their official capacity cannot copyrighted, Fair Use Permission applies to the challenge coins featured in this collection. That being stated, if you have questions or concerns, reach out to my email at [llbabcoc@iu.edu](mailto:llbabcoc@iu.edu).
