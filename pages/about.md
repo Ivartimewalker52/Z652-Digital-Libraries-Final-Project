@@ -10,7 +10,7 @@ credits: true
 
 {% include feature/jumbotron.html objectid="/objects/HomeBanner.jpg" %}
 
-{% include feature/nav-menu.html sections="About This Collection;Technical Details;For Further Research" %}
+{% include feature/nav-menu.html sections="About This Collection;Technical Details;For More Information" %}
 
 ## About This Collection
 
@@ -26,8 +26,7 @@ Challenge coins within were scanned using a Toshiba e-Studio printer at 600 DPI.
 
 Metadata fields for this project's digital objects can be found on the [Metadata Application Profile page]({{ '/metadata-application-profile.html' | relative_url }}).
 
-## For Further Research
+## For More Information
 
-If you're interested in learning more about challenge coins, please consult this report from the Congressional Research Service.
-
+If you're interested in learning more about challenge coins, please consult this report from the Library of Congress' Congressional Research Service.
 <iframe src="{{ '/assets/assets/docs/crs-2004-inr-0102_from_1_to_2.pdf' | relative_url }}" title="Congressional Research Service report on challenge coins" width="100%" height="800" style="border: 1px solid #ccc;" loading="lazy"></iframe>
