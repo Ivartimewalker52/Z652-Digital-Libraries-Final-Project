@@ -16,7 +16,7 @@ credits: true
 
 *Military Challenge Coins* is a digital collection showcasing military challenge coins from the United States. This project was created for my final project for ILS-Z652: Digital Libraries with Professor John Walsh. Its aim is to demonstrate my ability to design a digital library and my technical skills with CollectionBuilder.
 
-As part of their personal record keeping, veterans keep not only administrative records but also mementos. Across all branches of the U.S. military, leaders share a tradition of awarding challenge coins to recognize service members for outstanding performance. The coins vary in design and production, with units or individuals often creating their own unique designs. They serve as mementos of the occasions when they were awarded and as archival records of important historical events, including the Iraq War, represented by many coins in this collection.
+As part of their personal record keeping, veterans keep not only administrative records but also mementos. Across all branches of the U.S. military, leaders share a tradition of awarding challenge coins to recognize service members for outstanding performance. The coins vary in design and production, with units or individuals often creating their own unique designs. They serve as mementos of the occasions when they were awarded and as archival records of important historical events such as the Iraq War which can be seen in many coins within this collection.
 
 I’m thankful for the many veterans who generously gave me their time and digitized scans of their coins for this project.
 
