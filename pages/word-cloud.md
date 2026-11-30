@@ -4,7 +4,7 @@ layout: page
 permalink: /word-cloud.html
 ---
 
-Use this word cloud visualization to browse the coins by creator, subjects, military rank, shape, and language. The term size is determined by frequency. Each term is a link that will execute a search.
+Use this word cloud visualization to browse the coins by creator, subjects, military rank, shape, and language. The terms' size is determined by frequency. Each term is a link that will execute a search.
 
 <style>
   .browse-by-category { scroll-margin-top: 6rem; }
