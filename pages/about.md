@@ -10,7 +10,7 @@ credits: true
 
 {% include feature/jumbotron.html objectid="/objects/HomeBanner.jpg" %}
 
-{% include feature/nav-menu.html sections="About the Collection;Technical Details;For further research" %}
+{% include feature/nav-menu.html sections="About the Collection;Technical Details;For Further Research" %}
 
 ## About the Collection
 
@@ -29,7 +29,7 @@ Challenge coins within were scanned using a Toshiba e-Studio printer at 600 DPI.
 
 Metadata fields for this project's digital objects can be found on the [Metadata Application Profile page]({{ '/metadata-application-profile.html' | relative_url }}).
 
-## For further research
+## For Further Research
 
 If you're interested in learning more about challenge coins, please consult this report from the Congressional Research Service.
 
